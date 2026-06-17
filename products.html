@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | Elite Furnishings</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">Elite Furnishings</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="categories.html">Categories</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="cart.html">Cart <span id="cartCount">0</span></a></li>
+
+</ul>
+
+<div class="menu-btn">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+</header>
+
+<section class="page-hero">
+
+<div class="page-content">
+<h1>Our Products</h1>
+<p>Premium Furniture Collection</p>
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="products-controls">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Products...">
+
+<select id="categoryFilter">
+
+<option value="all">All Categories</option>
+
+<option value="living">Living Room</option>
+
+<option value="bedroom">Bedroom</option>
+
+<option value="office">Office</option>
+
+<option value="dining">Dining</option>
+
+</select>
+
+</div>
+
+<div class="grid" id="productsContainer">
+
+<div class="card product-card"
+data-category="living">
+
+<img src="product1.jpg">
+
+<h3>Luxury Sofa</h3>
+
+<p class="price">$499</p>
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<button class="btn add-cart">
+Add To Cart
+</button>
+
+</div>
+
+<div class="card product-card"
+data-category="bedroom">
+
+<img src="product2.jpg">
+
+<h3>King Size Bed</h3>
+
+<p class="price">$799</p>
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<button class="btn add-cart">
+Add To Cart
+</button>
+
+</div>
+
+<div class="card product-card"
+data-category="office">
+
+<img src="product4.jpg">
+
+<h3>Office Desk</h3>
+
+<p class="price">$299</p>
+
+<p>⭐⭐⭐⭐</p>
+
+<button class="btn add-cart">
+Add To Cart
+</button>
+
+</div>
+
+<div class="card product-card"
+data-category="dining">
+
+<img src="product5.jpg">
+
+<h3>Dining Table</h3>
+
+<p class="price">$699</p>
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<button class="btn add-cart">
+Add To Cart
+</button>
+
+</div>
+
+<div class="card product-card"
+data-category="living">
+
+<img src="product6.jpg">
+
+<h3>Modern Chair</h3>
+
+<p class="price">$199</p>
+
+<p>⭐⭐⭐⭐</p>
+
+<button class="btn add-cart">
+Add To Cart
+</button>
+
+</div>
+
+<div class="card product-card"
+data-category="bedroom">
+
+<img src="product7.jpg">
+
+<h3>Luxury Wardrobe</h3>
+
+<p class="price">$899</p>
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<button class="btn add-cart">
+Add To Cart
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>Elite Furnishings</h3>
+<p>Luxury Furniture Brand</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<p><a href="about.html">About</a></p>
+<p><a href="products.html">Products</a></p>
+<p><a href="contact.html">Contact</a></p>
+</div>
+
+<div>
+<h3>Services</h3>
+<p>Custom Furniture</p>
+<p>Delivery</p>
+<p>Installation</p>
+</div>
+
+<div>
+<h3>Follow Us</h3>
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+</div>
+
+</div>
+
+<p class="copyright">
+© 2026 Elite Furnishings. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
